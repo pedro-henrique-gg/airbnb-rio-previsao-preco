@@ -1,0 +1,14 @@
+#Base de dados principal
+dataset/
+
+#Base de dados secundárias/tratadas e o modelo
+dados.csv
+primeiros_registros.csv
+modelo.joblib
+
+#Jupyter checkpoints
+.ipynb_checkpoints/
+
+#Cache do python
+__pycache__/
+*.pyc
